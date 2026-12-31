@@ -11,11 +11,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0268-missing-number) |
 | [0724-find-pivot-index](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0724-find-pivot-index) |
+| [2270-number-of-ways-to-split-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2270-number-of-ways-to-split-array) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2780-minimum-index-of-a-valid-split) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0724-find-pivot-index) |
+| [2270-number-of-ways-to-split-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2270-number-of-ways-to-split-array) |
 ## Hash Table
 |  |
 | ------- |
