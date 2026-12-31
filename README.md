@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0268-missing-number) |
 | [0518-coin-change-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0518-coin-change-ii) |
 | [0724-find-pivot-index](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0724-find-pivot-index) |
+| [1732-find-the-highest-altitude](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/1732-find-the-highest-altitude) |
 | [2270-number-of-ways-to-split-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2270-number-of-ways-to-split-array) |
 | [2574-left-and-right-sum-differences](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2574-left-and-right-sum-differences) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2780-minimum-index-of-a-valid-split) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0724-find-pivot-index) |
+| [1732-find-the-highest-altitude](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/1732-find-the-highest-altitude) |
 | [2270-number-of-ways-to-split-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2270-number-of-ways-to-split-array) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2574-left-and-right-sum-differences](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2574-left-and-right-sum-differences) |
