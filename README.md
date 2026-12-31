@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0724-find-pivot-index) |
 | [2270-number-of-ways-to-split-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2270-number-of-ways-to-split-array) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2574-left-and-right-sum-differences](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1796-second-largest-digit-in-a-string](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/1796-second-largest-digit-in-a-string) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2483-minimum-penalty-for-a-shop) |
 ## Two Pointers
 |  |
 | ------- |
