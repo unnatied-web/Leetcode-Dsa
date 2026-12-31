@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0268-missing-number) |
+| [0518-coin-change-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0518-coin-change-ii) |
 | [0724-find-pivot-index](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0724-find-pivot-index) |
 | [2270-number-of-ways-to-split-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2270-number-of-ways-to-split-array) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2780-minimum-index-of-a-valid-split) |
@@ -52,4 +53,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0189-rotate-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0518-coin-change-ii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
