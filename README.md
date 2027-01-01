@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/1796-second-largest-digit-in-a-string) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2780-minimum-index-of-a-valid-split) |
 ## Math
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/1796-second-largest-digit-in-a-string) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/2483-minimum-penalty-for-a-shop) |
 ## Two Pointers
@@ -92,9 +94,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0918-maximum-sum-circular-subarray) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0918-maximum-sum-circular-subarray) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
