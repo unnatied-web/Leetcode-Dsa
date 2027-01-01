@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0152-maximum-product-subarray](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0268-missing-number) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0152-maximum-product-subarray) |
 | [0518-coin-change-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0518-coin-change-ii) |
 ## Knapsack Problem
 |  |
