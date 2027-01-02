@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0387-first-unique-character-in-a-string) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0125-valid-palindrome](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/unnatied-web/Leetcode-Dsa/tree/master/0189-rotate-array) |
 ## Dynamic Programming
 |  |
